@@ -17,6 +17,8 @@ import 'bio_screen.dart';
 import 'vibe_screen.dart';
 import 'prompt_picker.dart';
 import 'music_vibe_screen.dart';
+import 'current_food.dart';
+import 'favorite_media.dart';
 
 void main() {
   runApp(const SparkleApp());
@@ -50,6 +52,9 @@ class SparkleApp extends StatelessWidget {
         '/vibe_screen': (context) => const VibeScreen(),
         '/prompt_picker': (context) => const PromptPickerScreen(),
         '/music_vibe_screen.dart': (context) => const MusicVibeScreen(),
+        '/current_food.dart': (context) => const CurrentFoodScreen(),
+        '/favorite_media.dart': (context) => const FavoriteMediaScreen(),
+
       },
     );
   }

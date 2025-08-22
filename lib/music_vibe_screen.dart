@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'current_food.dart'; // Import your current_food.dart file here
 
 class MusicVibeScreen extends StatefulWidget {
   const MusicVibeScreen({super.key});
@@ -149,7 +150,10 @@ class _MusicVibeScreenState extends State<MusicVibeScreen> {
                 height: 50,
                 child: ElevatedButton(
                   onPressed: () {
-                    // TODO: Navigate to next screen
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => const CurrentFoodScreen()),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: Colors.lightBlueAccent,
@@ -177,7 +181,10 @@ class _MusicVibeScreenState extends State<MusicVibeScreen> {
               Center(
                 child: TextButton(
                   onPressed: () {
-                    // TODO: Skip action
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => const CurrentFoodScreen()),
+                    );
                   },
                   child: const Text(
                     'Skip',

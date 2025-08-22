@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'favorite_media.dart'; // Import FavoriteMediaScreen here
 
 class CurrentFoodScreen extends StatefulWidget {
   const CurrentFoodScreen({super.key});
@@ -85,13 +86,15 @@ class _CurrentFoodScreenState extends State<CurrentFoodScreen> {
                   selectedColor: Colors.orange.shade100,
                   backgroundColor: Colors.transparent,
                   shape: StadiumBorder(
-                    side: BorderSide(
-                      color: Colors.orange,
+                    side: const BorderSide(
+                      color: Color.fromARGB(255, 71, 225, 249),
                       width: 1,
                     ),
                   ),
                   labelStyle: TextStyle(
-                    color: isSelected ? Colors.black : Colors.orange,
+                    color: isSelected
+                        ? Colors.black
+                        : const Color.fromARGB(255, 25, 24, 22),
                     fontWeight: FontWeight.w500,
                   ),
                 );
@@ -102,7 +105,12 @@ class _CurrentFoodScreenState extends State<CurrentFoodScreen> {
               children: [
                 ElevatedButton(
                   onPressed: () {
-                    // Handle "Continue"
+                    // Navigate to FavoriteMediaScreen on Continue
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (context) => const FavoriteMediaScreen()),
+                    );
                   },
                   style: ElevatedButton.styleFrom(
                     minimumSize: const Size(double.infinity, 50),
@@ -123,7 +131,12 @@ class _CurrentFoodScreenState extends State<CurrentFoodScreen> {
                 const SizedBox(height: 10),
                 OutlinedButton(
                   onPressed: () {
-                    // Handle "Skip"
+                    // Navigate to FavoriteMediaScreen on Skip
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (context) => const FavoriteMediaScreen()),
+                    );
                   },
                   style: OutlinedButton.styleFrom(
                     minimumSize: const Size(double.infinity, 50),
